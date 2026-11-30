@@ -1,1 +1,1 @@
-print("hello, this is a standard print!)
+print('hello, this is a standard print!')
